@@ -24,7 +24,7 @@ public class DBUtil {
     /** 数据库账号 */
     private static final String USERNAME = "root";
 
-    /** 数据库密码 */
+    /** 数据库密码（课程演示环境默认值，部署时请按本机情况修改，勿使用日常重要密码） */
     private static final String PASSWORD = "12345678";
 
     static {
